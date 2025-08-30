@@ -1,0 +1,95 @@
+<div class="container mt-5 fade-in">
+  <div class="text-center mb-5">
+    <h1 class="display-1 fw-bold mb-3"> CTF Writeups</h1>
+    <p class="lead text-secondary fs-4">
+      Professional cybersecurity challenge solutions & detailed analysis
+    </p>
+    <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+      <span class="badge bg-primary fs-6 px-3 py-2">Web Exploitation</span>
+      <span class="badge bg-secondary fs-6 px-3 py-2">Reverse Engineering</span>
+      <span class="badge bg-success fs-6 px-3 py-2">Cryptography</span>
+    </div>
+  </div>
+
+  <div class="row g-4 mt-5">
+    <div
+      class="col-lg-4 col-md-6"
+      *ngFor="let writeup of writeups; let i = index"
+    >
+      <div
+        class="card writeup-card h-100 slide-in-left"
+        [style.animation-delay]="i * 0.1 + 's'"
+      >
+        <div class="card-body d-flex flex-column p-4">
+          <div class="writeup-header mb-3">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title fw-bold text-primary mb-0">
+                {{ writeup.title }}
+              </h5>
+              <span class="badge bg-primary">{{ writeup.difficulty }}</span>
+            </div>
+            <p class="card-text text-secondary mb-2">
+              <i class="fas fa-tag me-2"></i>{{ writeup.category }}
+            </p>
+            <p class="card-text text-light small">
+              <i class="fas fa-globe me-2"></i>{{ writeup.platform }}
+            </p>
+          </div>
+
+          <div class="writeup-content flex-grow-1">
+            <div class="writeup-stats mb-3">
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="">
+                    <div class="stat-number text-primary fw-bold">Easy</div>
+                    <div class="stat-label text-light small">Difficulty</div>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="">
+                    <div class="stat-number text-success fw-bold">Web</div>
+                    <div class="stat-label text-light small">Category</div>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="">
+                    <div class="stat-number text-warning fw-bold">30m</div>
+                    <div class="stat-label text-light small">Time</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="writeup-actions mt-auto">
+            <a [routerLink]="writeup.link" class="btn btn-primary w-100">
+              <i class="fas fa-book-open me-2"></i>Read Writeup
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card bg-gradient-primary text-white p-4">
+          <h3 class="fw-bold mb-3">🚀 Ready to Start Hacking?</h3>
+          <p class="mb-4">
+            Explore our comprehensive collection of CTF writeups and enhance
+            your cybersecurity skills.
+          </p>
+          <div class="d-flex gap-3 justify-content-center flex-wrap">
+            <a routerLink="/writeups" class="btn btn-light btn-lg">
+              <i class="fas fa-list me-2"></i>View All Writeups
+            </a>
+            <a routerLink="/about" class="btn btn-outline-light btn-lg">
+              <i class="fas fa-user me-2"></i>About Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

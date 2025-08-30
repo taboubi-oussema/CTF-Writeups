@@ -1,0 +1,33 @@
+.card {
+  border: 1px solid #495057;
+}
+
+.breadcrumb-item a {
+  text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+  text-decoration: underline;
+}
+
+.writeup-content h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #f8f9fa;
+}
+
+.writeup-content h3:first-child {
+  margin-top: 0;
+}
+
+.writeup-content ul {
+  padding-left: 1.5rem;
+}
+
+.writeup-content li {
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  font-size: 0.9rem;
+}

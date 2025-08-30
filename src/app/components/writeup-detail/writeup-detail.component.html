@@ -1,0 +1,42 @@
+<div class="container mt-5" *ngIf="writeup.title">
+  <div class="row">
+    <div class="col-md-10 mx-auto">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a routerLink="/writeups" class="text-light">Writeups</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            {{ writeup.title }}
+          </li>
+        </ol>
+      </nav>
+
+      <div class="card bg-secondary text-light">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <h1 class="card-title">{{ writeup.title }}</h1>
+            <div class="text-end">
+              <span class="badge bg-primary me-2">{{
+                writeup.difficulty
+              }}</span>
+              <span class="badge bg-secondary">{{ writeup.category }}</span>
+            </div>
+          </div>
+
+          <p class="text-light mb-4">{{ writeup.platform }}</p>
+
+          <div class="writeup-content" [innerHTML]="writeup.content"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container mt-5" *ngIf="!writeup.title">
+  <div class="text-center">
+    <h2>Writeup not found</h2>
+    <p>The requested writeup could not be found.</p>
+    <a routerLink="/writeups" class="btn btn-light">Back to Writeups</a>
+  </div>
+</div>

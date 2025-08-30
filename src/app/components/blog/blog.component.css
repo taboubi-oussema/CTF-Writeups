@@ -1,0 +1,19 @@
+.card {
+  border: 1px solid #495057;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-light {
+  background-color: #f8f9fa;
+  border-color: #dee2e6;
+}
+
+.btn-light:hover {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
